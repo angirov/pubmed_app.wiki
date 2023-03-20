@@ -6,6 +6,7 @@ Welcome to the pubmed_app wiki!
 
 Logging into a postgres server `sudo -u postgres psql postgres`
 
+Enter a DB `postgres=# \c favcolors`
 
 # Software/System Design/Architecture
 
