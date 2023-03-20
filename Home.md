@@ -6,6 +6,8 @@ Welcome to the pubmed_app wiki!
 
 Logging into a postgres server `sudo -u postgres psql postgres`
 
+List all DBs: `postgres=# \c`
+
 Enter a DB `postgres=# \c favcolors`
 
 List its tables: `favcolors=# \dt`
