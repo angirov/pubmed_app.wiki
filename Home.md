@@ -8,6 +8,8 @@ Logging into a postgres server `sudo -u postgres psql postgres`
 
 Enter a DB `postgres=# \c favcolors`
 
+List its tables: `favcolors=# \dt`
+
 # Software/System Design/Architecture
 
 ### Python software design
